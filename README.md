@@ -78,7 +78,7 @@ This is the schematic for the Doll House control system. It shows how 7 switches
 
 ## 👤 Author
 
-- **Name:** Kenneth Aldrin C. Contridas 
+- **Name:** sLurpiixD 
 - **Year:** 1st Year, 2nd Semester  
 - **Course/Subject:** Basic Electronics 2
 
